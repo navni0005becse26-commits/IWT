@@ -1,0 +1,67 @@
+PRACTICAL: Build a Student Portal Interface Using Bootstrap Components
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To build a student portal interface using the Bootstrap navbar, responsive navigation, forms, buttons, cards and grid components.
+
+Description:
+A student portal interface was built using Bootstrap 5.3.3. The page has a responsive navbar that collapses into a toggle button on small screens, dashboard and course cards arranged using the grid, and a student registration form built with Bootstrap form classes. A custom pink button style and theme colours were added using internal CSS.
+
+Features Included:
+1. Responsive navbar with a brand name, toggle button and collapsible menu links.
+2. Heading section with a welcome message.
+3. Three dashboard cards (Student Name, Course, Attendance) with buttons.
+4. Two course cards (Web Development, Programming in C) using the grid system.
+5. Registration form with Full Name, Email and Select Course fields, and Submit and Reset buttons.
+6. Custom button class (btn-pink) with a hover effect.
+7. Bootstrap JavaScript bundle linked for the navbar toggle.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- link
+- style
+- body
+- nav
+- div
+- a
+- button
+- span
+- ul, li
+- h1, h3, h5
+- p
+- form
+- label
+- input
+- select, option
+- footer
+- script
+
+CSS Properties Used:
+- background-color
+- font-family
+- color
+- padding
+- text-align
+- margin-bottom
+- border
+- margin-top
+
+Bootstrap Classes Used:
+- navbar, navbar-expand-lg, navbar-brand, navbar-toggler, navbar-toggler-icon, navbar-collapse, collapse, navbar-nav, nav-item, nav-link, ms-auto
+- container, row, g-3, col-md-4, col-md-6
+- card, p-3, p-4, text-center, mb-3, mt-4, mb-0, fw-bold
+- form-label, form-control, form-select, mb-3, btn, btn-secondary
+
+Output:
+The webpage successfully displays the student portal with a responsive navbar, cards arranged in a grid and a registration form, and the navigation menu collapses into a toggle button on small screens.
+
+Conclusion:
+The practical helped in understanding how Bootstrap components such as the navbar, cards, forms, buttons and grid are combined to build a responsive interface.

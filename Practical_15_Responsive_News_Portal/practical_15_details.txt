@@ -1,0 +1,64 @@
+PRACTICAL: Create a Responsive News Portal Using Media Queries
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive news portal webpage that works on mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+Description:
+A responsive webpage for the Chitkara News Portal was developed. The viewport meta tag, viewport units (vh, vw), relative units (rem and percentages) and two media query breakpoints were used so that the layout changes with the screen size. The six news cards are shown three per row on a desktop, two per row on a tablet and one below the other on a mobile phone.
+
+Features Included:
+1. Viewport meta tag for responsive scaling.
+2. Viewport units (vh and vw) used for padding, margins and gaps.
+3. Relative units (rem, %) used for font size and widths.
+4. Flexbox with flex-wrap for the news cards.
+5. Breakpoint at max-width 768px (tablet) changing the card width to 45%.
+6. Breakpoint at max-width 480px (mobile) showing the cards and menu links one below the other and reducing the heading size.
+7. Six news cards with headings, descriptions and Read More buttons.
+8. Header, navigation bar and footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- header
+- h1, h2, h3
+- p
+- nav
+- a
+- div
+- button
+- footer
+
+CSS Properties Used:
+- margin
+- font-family
+- background-color
+- color
+- text-align
+- padding
+- text-decoration
+- font-size
+- width
+- display
+- flex-wrap
+- gap
+- border
+- border-radius
+- box-sizing
+- line-height
+- margin-top
+
+Output:
+The webpage successfully adjusts its layout on desktop, tablet and mobile screen sizes using media queries.
+
+Conclusion:
+The practical helped in understanding responsive web design and how viewport units, relative units and media queries adapt a webpage to different screen sizes.

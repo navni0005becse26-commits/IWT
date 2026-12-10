@@ -1,0 +1,46 @@
+PRACTICAL: Test and Optimize a Responsive College Event Webpage
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS and media resources to improve the loading performance.
+
+Description:
+A responsive college event webpage with multiple images, a CSS file and a video was tested on different browsers and screen sizes and then optimized. The images were requested at a reduced size and quality and loaded lazily, the video was set not to preload, and the CSS was kept in a separate file (style_21.css) so that it can be cached by the browser.
+
+Features Included:
+1. Viewport meta tag for responsive display on all screen sizes.
+2. External stylesheet linked using style_21.css.
+3. Images resized and compressed using the w=600 and q=70 parameters in the image links.
+4. Lazy loading of the images using loading="lazy".
+5. Video with preload="none" so that it loads only when needed, with fallback text for browsers that do not support video.
+6. Alternative text for every image.
+7. Sections for Welcome, Upcoming Events (three cards), Event Gallery, Event Video and Contact.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- link
+- body
+- header
+- h1, h2, h3
+- p
+- nav
+- a
+- section
+- div
+- img
+- video, source
+- footer
+
+Output:
+The webpage successfully displays the event cards, gallery and video, and loads faster because of the optimized images, lazy loading and the video that is not preloaded.
+
+Conclusion:
+The practical helped in understanding how cross-browser testing and optimization techniques such as lazy loading, image compression and external CSS improve the loading performance of a webpage.

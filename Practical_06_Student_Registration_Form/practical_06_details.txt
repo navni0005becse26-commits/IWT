@@ -1,0 +1,42 @@
+PRACTICAL: Create an HTML5 Student Registration Form
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+
+Description:
+A student registration form was developed using HTML5 form elements. The form collects the name, roll number, password, gender, department, technical interests, email, phone number and address of a student, and has submit and reset buttons.
+
+Features Included:
+1. Text fields for full name and roll number.
+2. Password field for the password.
+3. Radio buttons for selecting the gender.
+4. Dropdown list for selecting the department.
+5. Checkboxes for selecting technical interests.
+6. Email and telephone input types.
+7. Text area for the address.
+8. Submit and Clear (reset) buttons.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- h1
+- form
+- br
+- input
+- select, option
+- textarea
+
+Output:
+The webpage successfully displays the student registration form with all the input controls, and the Clear button resets the entered values.
+
+Conclusion:
+The practical helped in understanding the different form elements and input types available in HTML5 for collecting user data.

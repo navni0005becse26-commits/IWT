@@ -1,0 +1,52 @@
+PRACTICAL: Improve the Student Portal Webpage for Accessibility
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To improve the college student portal webpage by using semantic HTML elements, meaningful labels, accessible form controls and keyboard-friendly navigation so that it can be used by a wider range of users.
+
+Description:
+The student portal webpage was improved for accessibility. Semantic elements (header, nav, main, section and footer) and a language attribute on the html element were used, every form control was connected to a meaningful label using the for and id attributes, and links, buttons and form controls were used so that the page can be navigated with the keyboard.
+
+Features Included:
+1. Language declared using lang="en" on the html element.
+2. Semantic elements header, nav, main, section and footer.
+3. Labels connected to the form controls using the for and id attributes.
+4. Required fields and placeholders to guide the user in the feedback form.
+5. Native links and buttons that can be reached and used with the keyboard (Tab and Enter keys).
+6. Proper heading hierarchy (h1, h2) and data presented in a table with header cells.
+7. Feedback message shown after the form.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- h1, h2
+- p
+- hr
+- nav
+- a
+- main
+- section
+- b
+- button
+- table, tr, th, td
+- form
+- label
+- br
+- input
+- textarea
+- footer
+
+Output:
+The webpage successfully displays the student portal, and all the links, buttons and form controls can be used with the keyboard and are described by meaningful labels.
+
+Conclusion:
+The practical helped in understanding how semantic elements, labels and native controls make a webpage more accessible to a wider range of users.

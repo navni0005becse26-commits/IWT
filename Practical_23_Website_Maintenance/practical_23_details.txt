@@ -1,0 +1,55 @@
+PRACTICAL: Maintain a Deployed Website
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To perform maintenance of the deployed website by updating the webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behaviour on different screen sizes.
+
+Description:
+The deployed college website was maintained and updated. The text of the Home and About sections was improved, a default text colour and a hover colour for the navigation links were added for better readability, comments were added to mark the sections, and the plain website text in the contact section was replaced by a working link to the university website. The code was then checked for HTML and CSS errors and tested on different screen sizes.
+
+Features Included:
+1. Updated content in the Home and About Us sections.
+2. Working link to the university website opening in a new tab using target="_blank" with rel="noopener noreferrer".
+3. Default text colour added on the body for readability.
+4. Hover colour added on the navigation links.
+5. Comments added to mark the header, navigation and sections.
+6. Media query for screens up to 600px wide checked for responsive behaviour.
+7. Code validated for HTML and CSS errors.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- style
+- body
+- header
+- h1, h2
+- p
+- nav
+- a
+- section
+- ul, li
+- footer
+
+CSS Properties Used:
+- margin
+- font-family
+- background-color
+- color
+- text-align
+- padding
+- text-decoration
+- border-radius
+- display
+
+Output:
+The updated website is successfully displayed with the improved content, a working external link and a layout that adjusts properly on small screens.
+
+Conclusion:
+The practical helped in understanding the importance of regularly updating a website, correcting links and validating the code to keep it error-free and accessible.

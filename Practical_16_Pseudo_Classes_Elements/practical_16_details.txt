@@ -1,0 +1,62 @@
+PRACTICAL: Develop a Webpage Using CSS Pseudo-classes and Pseudo-elements
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a webpage using pseudo-classes and pseudo-elements, and to use the ::before and ::after pseudo-elements to insert decorative content without modifying the HTML.
+
+Description:
+A Student Corner webpage for Chitkara University was developed. The :hover pseudo-class changes the style of the boxes, links and buttons when the mouse is over them. The ::before and ::after pseudo-elements add star symbols around the h2 headings, and ::first-letter styles the first letter of the paragraphs, all without changing the HTML.
+
+Features Included:
+1. h2::before and h2::after inserting a star symbol before and after the headings.
+2. ::first-letter pseudo-element styling the first letter of each box paragraph.
+3. .box:hover changing the background and border colour and enlarging the box.
+4. a:hover changing the link colour.
+5. button:hover changing the button colour.
+6. Four boxes (Campus Events, Student Clubs, Library, Sports) arranged using Flexbox.
+7. Useful link to the university website and a footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- h1, h2, h3
+- div
+- p
+- button
+- a
+- footer
+
+CSS Properties Used:
+- background-color
+- font-family
+- margin
+- text-align
+- color
+- padding
+- display
+- flex-wrap
+- justify-content
+- gap
+- border
+- width
+- box-sizing
+- border-color
+- transform
+- text-decoration
+- content
+- font-size
+- font-weight
+
+Output:
+The webpage successfully displays star symbols around the headings without any extra HTML, and the boxes, links and buttons change their style when the mouse pointer is placed over them.
+
+Conclusion:
+The practical helped in understanding how pseudo-classes and pseudo-elements add interaction and decorative content to a webpage using only CSS.

@@ -1,0 +1,71 @@
+PRACTICAL: Develop and Deploy a Complete Responsive Website (Mini Project)
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization and deployment techniques as a mini project.
+
+Description:
+A complete responsive college website (My College) was developed as a mini project using HTML5, CSS3 and Bootstrap 5.3.3. The website has a responsive navbar, a home section with a call-to-action button, an About section, course cards arranged using the Bootstrap grid and a contact form. Custom CSS was used for the green colour theme and the website was tested, optimized and deployed.
+
+Features Included:
+1. Responsive navbar with a toggle button and ARIA attributes (aria-controls, aria-expanded, aria-label).
+2. Home section with a heading, tagline and Explore Courses button.
+3. About Us section with a short description of the college.
+4. Three course cards (Computer Science, Information Technology, Mechanical Engineering) using the Bootstrap grid.
+5. Contact form with labels and required Name, Email and Message fields.
+6. Custom button (btn-custom) and a green colour theme using internal CSS.
+7. Footer with the copyright symbol.
+8. Bootstrap JavaScript bundle linked for the navbar toggle.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- link
+- style
+- body
+- nav
+- div
+- a
+- button
+- span
+- ul, li
+- section
+- h1, h2, h5
+- p
+- form
+- label
+- input
+- textarea
+- footer
+- script
+
+CSS Properties Used:
+- font-family
+- background-color
+- color
+- font-weight
+- text-align
+- padding
+- font-size
+- margin-bottom
+- border
+- height
+
+Bootstrap Classes Used:
+- navbar, navbar-expand-lg, navbar-brand, navbar-toggler, navbar-toggler-icon, navbar-collapse, collapse, navbar-nav, nav-item, nav-link, ms-auto
+- container, row, g-4, col-md-4, col-md-6, justify-content-center
+- card, shadow-sm, p-4, btn, mt-3, mb-3, text-center, bg-light
+- form-label, form-control
+
+Output:
+The website is successfully displayed as a complete responsive website with a collapsible navbar, a home banner, course cards in a grid and a working contact form layout on all screen sizes.
+
+Conclusion:
+The practical helped in combining HTML5, CSS3 and Bootstrap with testing, optimization and deployment techniques to build and publish a complete responsive website.

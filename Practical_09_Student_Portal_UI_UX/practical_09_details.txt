@@ -1,0 +1,52 @@
+PRACTICAL: Create a Student Portal Webpage Applying Basic UI/UX Principles
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a college student portal webpage with a well-organised navigation menu, structured content sections, buttons, forms and feedback messages using basic UI/UX principles.
+
+Description:
+A student portal webpage was developed with a consistent layout. The page has a navigation menu and clearly separated Dashboard, Academics, Profile and Feedback sections. Buttons, a table of attendance, a feedback form and a feedback message were included to make the interface simple and easy to use.
+
+Features Included:
+1. Header with the university name and a welcome message.
+2. Navigation menu linking to Dashboard, Academics, Profile and Feedback sections.
+3. Dashboard section with an important notice and a button.
+4. Table showing the attendance of three subjects.
+5. Student profile section with name, roll number, branch and year, and an Edit Profile button.
+6. Feedback form with labels, required fields, a text area and Submit and Reset buttons.
+7. Feedback message shown below the form and a footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- h1, h2
+- p
+- hr
+- nav
+- a
+- main
+- section
+- b
+- button
+- table, tr, th, td
+- form
+- label
+- br
+- input
+- textarea
+- footer
+
+Output:
+The webpage successfully displays the student portal with a clear navigation menu, structured sections, buttons, a feedback form and a feedback message.
+
+Conclusion:
+The practical helped in understanding how consistent layout, clear navigation, grouped content and feedback messages make a webpage easy to use.

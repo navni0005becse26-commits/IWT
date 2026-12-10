@@ -1,0 +1,64 @@
+PRACTICAL: Apply CSS Transforms, Transitions and Keyframe Animations
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a webpage by applying CSS transforms, transitions and keyframe animations to images, buttons, cards and other interface elements.
+
+Description:
+A Campus Life webpage for Chitkara University was developed using CSS transforms, transitions and keyframe animations. The cards lift and enlarge on hover, the images zoom, the buttons change colour and size smoothly, the welcome heading moves from side to side and the header colour changes continuously.
+
+Features Included:
+1. Transform on the cards using translateY and scale on hover, with a box shadow.
+2. Transform scale on the images on hover.
+3. Transition on the cards, images and buttons for smooth changes (0.5s).
+4. Keyframe animation "heading" changing the header background colour continuously.
+5. Keyframe animation "move" moving the welcome heading from left to right and back (translateX).
+6. Four cards with images, headings, descriptions and Explore buttons laid out using Flexbox.
+7. Alternative text added for all the images.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- header
+- h1, h2, h3
+- p
+- div
+- img
+- button
+- footer
+
+CSS Properties Used:
+- background-color
+- font-family
+- margin
+- color
+- text-align
+- padding
+- animation
+- display
+- flex-wrap
+- justify-content
+- gap
+- border
+- width
+- box-sizing
+- transition
+- transform
+- box-shadow
+- height
+- object-fit
+- margin-top
+
+Output:
+The webpage successfully displays the animated header and welcome heading, and the cards, images and buttons respond smoothly when the mouse pointer is placed over them.
+
+Conclusion:
+The practical helped in understanding how transforms, transitions and keyframe animations make a webpage more interactive and attractive using only CSS.

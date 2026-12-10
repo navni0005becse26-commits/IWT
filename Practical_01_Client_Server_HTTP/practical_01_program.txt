@@ -1,0 +1,31 @@
+Experiment No. 1
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Program: Client–Server Architecture
+The client (the browser) sends a request and the server (a web server) sends back a response.
+- Client: the program that requests a service, such as Chrome, Firefox or Edge.
+- Server: the program that listens for requests and replies, such as Apache, Nginx or Node.js.
+
+Steps in loading a web page:
+1. The user types a URL such as https://example.com in the browser.
+2. DNS: the browser converts the domain name into an IP address.
+3. TCP: the browser connects to the server, on port 80 for HTTP or 443 for HTTPS.
+4. HTTP request: the browser asks for the page, for example GET /.
+5. Processing: the server finds the file or runs server-side code, possibly querying a database.
+6. HTTP response: the server returns a status code, headers and the content (HTML).
+7. Rendering: the browser reads the HTML, requests CSS, JS and images, and shows the page.
+
+Program: Observing HTTP in Developer Tools
+1. Open Chrome and press F12 (Ctrl+Shift+I) to open Developer Tools.
+2. Click the Network tab and tick Disable cache.
+3. Open https://example.com and reload the page.
+4. Click the first request in the list (the HTML document).
+5. Open the Headers tab and note the details below.
+6. Open https://www.google.com/abc to observe a 404 response.
+
+Field          Value observed
+Request URL    https://example.com/
+Request Method GET
+Status Code    200 OK
+Content-Type   text/html; charset=utf-8
+Server         cloudflare

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara Campus Life</title>
+    <style>
+        body {
+            background-color: #E8EFE5;
+            font-family: Arial;
+            margin: 15px;
+        }
+        header {
+            background-color: #A3B18A;
+            color: #34452B;
+            text-align: center;
+            padding: 20px;
+            animation: heading 2s infinite alternate;
+        }
+        @keyframes heading {
+            from {
+                background-color: #A3B18A;
+            }
+            to {
+                background-color: #C4D1AE;
+            }
+        }
+        h2 {
+            color: #606C38;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background-color: #F8F5EE;
+            border: 2px solid #87945A;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            box-sizing: border-box;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+        /* Card transform and transition */
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 5px 5px 15px #87945A;
+        }
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        /* Image animation on hover */
+        .card img:hover {
+            transform: scale(1.1);
+        }
+        .card h3 {
+            color: #606C38;
+        }
+        .card p {
+            color: #444444;
+        }
+        button {
+            background-color: #E98B73;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+        /* Button transition */
+        button:hover {
+            background-color: #D96B55;
+            color: white;
+            transform: scale(1.1);
+        }
+        /* Keyframe animation */
+        .welcome {
+            text-align: center;
+            animation: move 3s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateX(-20px);
+            }
+            to {
+                transform: translateX(20px);
+            }
+        }
+        footer {
+            background-color: #606C38;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHITKARA UNIVERSITY</h1>
+        <p>Explore Your Campus Life</p>
+    </header>
+    <h2 class="welcome">WELCOME TO CAMPUS LIFE</h2>
+    <div class="container">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbzTLLoikZiJmGqDq0oT_wI1fWSZvALMpaJTlan8DisA&s=10" alt="University campus">
+            <h3>Campus Life</h3>
+            <p>Enjoy learning and making memories with friends at Chitkara.</p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=500" alt="College event">
+            <h3>College Events</h3>
+            <p>Take part in cultural events, fests and fun activities.</p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=500" alt="Students studying">
+            <h3>Learning</h3>
+            <p>Discover new ideas and improve your knowledge every day.</p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports activity">
+            <h3>Sports</h3>
+            <p>Stay active and participate in different sports activities.</p>
+            <button>Explore</button>
+        </div>
+    </div>
+    <footer>
+        <p>CHITKARA UNIVERSITY</p>
+        <p>Designed by a Student | 2026</p>
+    </footer>
+</body>
+</html>

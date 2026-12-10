@@ -1,0 +1,48 @@
+PRACTICAL: Create a College Event Webpage With Images, Audio and Video
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a college event webpage incorporating images, audio and video using appropriate HTML5 elements and attributes.
+
+Description:
+A webpage for a college Halloween event (Spooky Fest 2026) was developed. The page gives the event details and includes two images with alternative text, an audio player and a video player using the HTML5 img, audio and video elements.
+
+Features Included:
+1. Header with the event name, fest name and university name.
+2. Navigation links to the About, Images and Audio and Video sections.
+3. About the Event section with date, time and venue.
+4. Two images with alt text, width and height attributes.
+5. Audio player with controls using the audio and source elements (MP3).
+6. Video player with controls using the video and source elements (MP4).
+7. Page colours set using the bgcolor, text and color attributes.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- center
+- h1, h2
+- font
+- p
+- hr
+- nav
+- a
+- section
+- b
+- img
+- audio, video, source
+- footer
+
+Output:
+The webpage successfully displays the event details, two images, an audio player and a video player that can be played using the browser controls.
+
+Conclusion:
+The practical helped in understanding how images, audio and video can be embedded in a webpage using HTML5 elements and their attributes.

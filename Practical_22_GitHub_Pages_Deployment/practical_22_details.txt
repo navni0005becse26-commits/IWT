@@ -1,0 +1,55 @@
+PRACTICAL: Deploy a Static Website on GitHub Pages
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To deploy a tested and optimized static website on GitHub Pages by creating and configuring a repository and uploading the required website files.
+
+Description:
+A static college website was prepared using HTML and internal CSS and was deployed on GitHub Pages. A GitHub repository was created and configured, and the website files were uploaded so that the website can be opened through a public link. The website has a header, a navigation bar, four sections, a footer and a media query for small screens.
+
+Features Included:
+1. Header with the website name and tagline.
+2. Navigation bar with links to Home, About, Courses and Contact sections.
+3. Four content sections (Home, About Us, Our Courses, Contact Us).
+4. Unordered list of courses offered.
+5. Responsive design using a media query for screens up to 600px wide.
+6. Footer with the copyright symbol using the &copy; entity.
+7. Website hosted on GitHub Pages using a GitHub repository.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- style
+- body
+- header
+- h1, h2
+- p
+- nav
+- a
+- section
+- ul, li
+- footer
+
+CSS Properties Used:
+- margin
+- font-family
+- background-color
+- color
+- text-align
+- padding
+- text-decoration
+- border-radius
+- display
+
+Output:
+The static website is successfully displayed with a green header, navigation bar and white content sections, and it adjusts to small screens.
+
+Conclusion:
+The practical helped in understanding how a static website is hosted for free on GitHub Pages using a repository.

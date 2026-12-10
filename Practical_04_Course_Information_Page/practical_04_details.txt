@@ -1,0 +1,46 @@
+PRACTICAL: Create a Course Information Webpage Using Lists, Tables and Links
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks and navigation links.
+
+Description:
+A course information webpage for the B.Tech Computer Science course was developed. The semester 1 subjects were shown using an ordered list with nested unordered lists for the topics, the subjects and their credits were shown in a table, and useful websites were listed with external hyperlinks. A navigation bar links to the sections of the page.
+
+Features Included:
+1. Centered header with the page title and course name.
+2. Navigation links to Home, Subjects, Credits and Resources sections.
+3. Ordered list of four semester 1 subjects with nested unordered lists of topics.
+4. Table with borders showing the serial number, subject and credits of six subjects.
+5. Unordered list of useful websites (W3Schools, GeeksforGeeks, Programiz) opening in a new tab.
+6. Horizontal lines separating the sections and a footer with the university name.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- center
+- h1, h2
+- font
+- hr
+- nav
+- a
+- section
+- p
+- ol, ul, li
+- table, tr, th, td
+- footer
+
+Output:
+The webpage successfully displays the course information with nested lists, a bordered table of subjects and credits, and working navigation and external links.
+
+Conclusion:
+The practical helped in understanding how to organise information using ordered, unordered and nested lists, tables and hyperlinks in HTML.

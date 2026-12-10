@@ -1,0 +1,60 @@
+PRACTICAL: Develop a Responsive Food Menu Using CSS Flexbox
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Description:
+A food menu webpage for Chitkara Cremeo was developed using CSS Flexbox. The menu has two categories, Snacks and Fast Food and Beverages, and every item is shown in a card. The flex container uses row direction, wrapping, centered alignment and a gap, so the cards move to the next line when the screen becomes narrow.
+
+Features Included:
+1. Heading, subheading and OUR MENU title styled with background colours and borders.
+2. display: flex on the menu container.
+3. flex-direction: row to place the cards in a row.
+4. flex-wrap: wrap so that the cards move to the next line on smaller screens.
+5. justify-content: center to align the cards in the centre.
+6. gap: 20px to give equal spacing between the cards.
+7. Five Snacks and Fast Food items and three Beverages items with prices.
+8. Footer with a thank-you message.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- h1, h2, h3
+- div
+- p
+- footer
+
+CSS Properties Used:
+- background-color
+- font-family
+- margin
+- text-align
+- color
+- padding
+- border
+- margin-top
+- display
+- flex-direction
+- flex-wrap
+- justify-content
+- gap
+- width
+- min-height
+- box-sizing
+- font-size
+- font-weight
+
+Output:
+The webpage successfully displays the food menu as neatly aligned cards with prices, and the cards wrap onto the next line when the browser window is made narrower.
+
+Conclusion:
+The practical helped in understanding how Flexbox properties control the direction, alignment, spacing and wrapping of items in a responsive layout.

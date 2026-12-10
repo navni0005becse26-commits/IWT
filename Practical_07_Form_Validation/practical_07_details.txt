@@ -1,0 +1,46 @@
+PRACTICAL: Enhance the Student Registration Form With HTML5 Validation
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email and other appropriate attributes.
+
+Description:
+The student registration form was enhanced with HTML5 validation. The form is divided into Personal Information, Academic Information, Contact Information and Declaration sections using fieldset and legend, and the validation attributes make the browser check the entered values before the form is submitted.
+
+Features Included:
+1. Required attribute on the important fields, radio groups, dropdown lists and the declaration checkbox.
+2. minlength and maxlength for the name, father's name, password and address.
+3. pattern="[0-9]{10}" with a title message for the roll number and phone number.
+4. Email input type for email validation.
+5. Number input with min="16" and max="30" for the age.
+6. Placeholders giving hints in the input fields.
+7. Default empty option (Choose Department / Choose Semester) to force a selection.
+8. Form grouped using fieldset and legend, with Submit Registration and Clear Form buttons.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- h1, h2
+- font
+- form
+- fieldset, legend
+- b
+- br
+- input
+- select, option
+- textarea
+- center
+
+Output:
+The webpage successfully displays the registration form, and the browser shows validation messages when a required field is empty or a value does not match the given pattern or range.
+
+Conclusion:
+The practical helped in understanding how HTML5 validation attributes can check user input in the browser without writing any JavaScript.

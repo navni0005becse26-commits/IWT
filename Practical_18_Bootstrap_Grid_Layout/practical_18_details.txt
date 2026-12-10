@@ -1,0 +1,60 @@
+PRACTICAL: Develop a Webpage Layout Using the Bootstrap Grid System and Utility Classes
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a webpage layout using the Bootstrap grid system and utility classes.
+
+Description:
+A student dashboard webpage was developed using Bootstrap 5.3.3 loaded from a CDN. The Bootstrap navbar, container, row and column classes were used to create a responsive grid of six dashboard cards, and spacing, text and background utility classes were used for the alignment and spacing of the content. Some custom CSS was added for the colours and the card design.
+
+Features Included:
+1. Bootstrap 5.3.3 CSS linked using the CDN.
+2. Header with the university name and a navigation bar using Bootstrap navbar classes.
+3. Bootstrap container, row and column classes forming the grid.
+4. Six dashboard cards (My Courses, Assignments, Attendance, College Events, Library, Examinations) in a responsive grid.
+5. Responsive columns: three cards per row on medium screens and two per row on small screens.
+6. Utility classes for spacing, text alignment and colours.
+7. Custom card design and button hover effect using internal CSS.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- link
+- style
+- body
+- div
+- h1, h2, h3
+- p
+- nav
+- a
+- button
+- footer
+- script
+
+CSS Properties Used:
+- background-color
+- font-family
+- color
+- padding
+- text-align
+- border
+- border-radius
+- height
+
+Bootstrap Classes Used:
+- navbar, navbar-expand, navbar-nav, nav-link, bg-warning-subtle, justify-content-center
+- container, row, g-4, col-md-4, col-sm-6
+- text-center, text-dark, mx-3, my-5, mb-4
+
+Output:
+The webpage successfully displays the Student Dashboard with the cards arranged in a responsive grid that changes with the screen size.
+
+Conclusion:
+The practical helped in understanding how the Bootstrap grid system and utility classes are used to create a responsive layout quickly.

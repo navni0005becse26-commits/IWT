@@ -1,0 +1,55 @@
+PRACTICAL: Debug and Validate a College Website Using Browser Developer Tools
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To identify and correct alignment, link, HTML and CSS errors of a college website using the Browser Developer Tools and to validate the corrected code.
+
+Description:
+A college website developed using HTML5 and CSS3 was checked using the Browser Developer Tools to find the misaligned elements, the non-working links and the HTML and CSS errors. The corrected webpage uses a proper HTML5 structure, navigation links whose href values match the section ids, and CSS that centres and aligns the sections properly.
+
+Features Included:
+1. Proper HTML5 document structure with lang, charset and viewport meta tag.
+2. Navigation links (Home, About, Courses, Contact) that point to the matching section ids.
+3. Centered container sections using width, margin and padding.
+4. Course boxes with a coloured left border.
+5. Hover effect on the navigation links.
+6. Comments added in the code to mark every section.
+7. Corrected code validated for HTML and CSS errors.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- style
+- body
+- header
+- h1, h2, h3
+- p
+- nav
+- a
+- div
+- footer
+
+CSS Properties Used:
+- margin
+- font-family
+- background-color
+- color
+- text-align
+- padding
+- text-decoration
+- width
+- border-radius
+- border-left
+
+Output:
+The corrected webpage successfully displays the college website with properly aligned sections and working navigation links, without any HTML or CSS errors.
+
+Conclusion:
+The practical helped in understanding how the Browser Developer Tools and validators are used to find and correct errors in HTML and CSS code.

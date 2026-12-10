@@ -1,0 +1,56 @@
+PRACTICAL: Create a Student Profile Webpage Demonstrating CSS Selectors
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Description:
+A student profile webpage was developed to demonstrate the different CSS selectors. Each type of selector is written in the internal stylesheet with a comment, an external stylesheet (style_12.css) is also linked, and a separate section of the page shows how specificity decides which colour is applied to the paragraphs.
+
+Features Included:
+1. Element selectors (body, h1, p).
+2. Class selectors (.profile, .info, .details).
+3. ID selectors (#name, #highlight).
+4. Attribute selector input[type="text"].
+5. Combined (grouped) selector h2, h3.
+6. Specificity example with an element selector, a class selector and an ID selector applied on paragraphs.
+7. Inheritance example where the colour set on the body is inherited by child elements such as list items.
+8. External stylesheet linked using style_12.css.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- link
+- body
+- h1, h2, h3
+- div
+- p
+- b
+- ul, li
+- label
+- input
+- br
+- footer
+
+CSS Properties Used:
+- background-color
+- font-family
+- color
+- text-align
+- border
+- padding
+- margin
+- font-size
+
+Output:
+The webpage successfully displays the student profile in coloured boxes, and the three paragraphs show different colours because of the element, class and ID selectors, with the ID selector having the highest priority.
+
+Conclusion:
+The practical helped in understanding the different types of CSS selectors and how specificity and inheritance decide the final style of an element.

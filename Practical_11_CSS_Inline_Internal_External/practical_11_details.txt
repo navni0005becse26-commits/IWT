@@ -1,0 +1,54 @@
+PRACTICAL: Style a Webpage Using Inline, Internal and External CSS
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To style a webpage using inline, internal and external CSS and to demonstrate selectors, colours, units, typography and basic text styling.
+
+Description:
+A webpage about CSS was styled using all three types of CSS. Internal CSS written in the style tag was used for the element, class and ID selectors, an external stylesheet (style_11.css) was linked using the link tag, and inline CSS was applied directly on the main heading and the footer text.
+
+Features Included:
+1. Internal CSS using element selectors (body, h1, h2, p), a class selector (.box) and an ID selector (#special).
+2. External CSS linked using the link tag (style_11.css).
+3. Inline CSS applied on the main heading and the footer paragraph using the style attribute.
+4. Colours specified using hexadecimal values.
+5. Units such as px used for font size, padding, margin and borders.
+6. Typography using font-family, font-size and font-weight.
+7. Text styling using text-align and colour.
+8. Content grouped in boxes with a background colour, border, padding and margin.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- link
+- body
+- h1, h2, h3
+- div
+- p
+- ul, li
+- b
+- footer
+
+CSS Properties Used:
+- background-color
+- font-family
+- color
+- text-align
+- font-size
+- border
+- padding
+- margin
+- font-weight
+
+Output:
+The webpage successfully displays the styled content with coloured boxes, a centered heading and formatted text, showing how the three types of CSS are applied.
+
+Conclusion:
+The practical helped in understanding the three ways of applying CSS to an HTML page and the basic selectors, colours, units and text properties.

@@ -1,0 +1,31 @@
+PRACTICAL: Client–Server Architecture and HTTP Requests and Responses Using Browser Developer Tools
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To understand client–server architecture and to observe HTTP requests and responses using the browser Developer Tools.
+
+Description:
+The working of client–server architecture was studied, where the client (the browser) sends a request and the server sends back a response. The seven steps involved in loading a web page were noted. Chrome Developer Tools was then used to observe the HTTP request and response of https://example.com and a 404 response from https://www.google.com/abc.
+
+Features Included:
+1. Explanation of the roles of the client (Chrome, Firefox, Edge) and the server (Apache, Nginx, Node.js).
+2. Seven steps of loading a web page: URL, DNS, TCP connection, HTTP request, server processing, HTTP response and rendering.
+3. Opening Developer Tools using F12 or Ctrl+Shift+I.
+4. Using the Network tab with the Disable cache option ticked.
+5. Inspecting the first request (the HTML document) and its Headers tab.
+6. Observing a 404 response by opening https://www.google.com/abc.
+
+Tools Used:
+- Google Chrome Developer Tools
+- Network tab
+- Headers tab
+
+Output:
+The request to https://example.com/ used the GET method and returned the status code 200 OK with the content type text/html; charset=utf-8 from the server cloudflare. Opening https://www.google.com/abc showed a 404 response.
+
+Conclusion:
+The practical helped in understanding how a browser and a web server communicate and how HTTP requests, responses and status codes can be observed using the Developer Tools.

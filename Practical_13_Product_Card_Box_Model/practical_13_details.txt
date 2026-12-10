@@ -1,0 +1,55 @@
+PRACTICAL: Design a Product Card Layout Using the CSS Box Model
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To design a product card layout using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.
+
+Description:
+A product card layout for a college shopping store (Campus Corner) was designed. Three product cards for headphones, a smart watch and a college bag are placed inside a container. The box model properties were used to give every card a fixed size, spacing, border and background, and box-sizing: border-box was used so that the padding and border are included in the width and height.
+
+Features Included:
+1. Main heading and subheading styled with padding, border and background colour.
+2. Container with a percentage width, auto margins, padding and border.
+3. Three product cards of fixed width and height shown side by side using inline-block.
+4. Margin, padding and border applied on every card.
+5. Different background colour for every card.
+6. box-sizing: border-box used on the cards.
+7. Price and special offer labels styled inside each card.
+8. External stylesheet linked using style_13.css.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- link
+- body
+- h1, h2, h3
+- div
+- p
+
+CSS Properties Used:
+- background-color
+- font-family
+- text-align
+- color
+- padding
+- border
+- width
+- margin
+- height
+- display
+- box-sizing
+- font-size
+- font-weight
+
+Output:
+The webpage successfully displays three equal-sized product cards with different background colours, prices and offers, centered inside a bordered container.
+
+Conclusion:
+The practical helped in understanding the CSS box model and how margin, padding, border, width, height and box-sizing affect the layout of an element.

@@ -1,0 +1,41 @@
+PRACTICAL: Create a Personal Profile Webpage Using HTML5
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a basic personal profile webpage using the HTML5 document structure, headings, paragraphs, text formatting and hyperlinks.
+
+Description:
+A personal profile webpage was developed using HTML5. The webpage contains an introduction, an About Me section, interests, education, contact information and a useful link. Headings and paragraphs were used to organise the content, bold and italic tags were used for emphasis, and hyperlinks were added for email and the university website.
+
+Features Included:
+1. Underlined main heading displaying MY PERSONAL PROFILE.
+2. Introduction showing the student's name, course and university.
+3. About Me, My Interests and Education sections created with h2 headings and paragraphs.
+4. Bold and italic text formatting for important words.
+5. Email link using the mailto attribute.
+6. University website link that opens in a new tab using target="_blank".
+7. Pink page background set using the bgcolor attribute.
+8. Horizontal line and a closing thank-you message in italics.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- h1, h2
+- b, i, u
+- p
+- a
+- hr
+
+Output:
+The webpage successfully displays the personal profile of the student on a pink background with properly formatted headings, paragraphs and working email and university links.
+
+Conclusion:
+The practical helped in understanding the basic structure of an HTML5 document and the use of headings, paragraphs, text formatting tags and hyperlinks for creating a simple personal profile webpage.

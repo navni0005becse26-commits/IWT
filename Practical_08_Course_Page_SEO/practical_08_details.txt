@@ -1,0 +1,44 @@
+PRACTICAL: Create an Online Course Webpage With Meta Tags, Favicon and Basic SEO
+
+Name: Navni
+Roll Number: 2610990005
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+Description:
+An online course webpage for Digital Transformation and Product Management was developed. Meta tags for description, keywords, author and viewport were added in the head section along with a page title and a favicon. The content was organised using semantic elements and a proper heading hierarchy.
+
+Features Included:
+1. Meta tags for description, keywords, author, viewport and character set.
+2. Meaningful page title for search engines and browser tabs.
+3. Favicon added using the link tag (fav.webp).
+4. Semantic elements header, nav, main, section and footer.
+5. Heading hierarchy using h1, h2 and h3 for the course modules.
+6. Navigation links to the Course Overview, Course Modules and Contact sections.
+7. Link to the university website in the footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- link
+- body
+- header
+- h1, h2, h3
+- p
+- nav
+- a
+- main
+- section
+- footer
+
+Output:
+The webpage successfully displays the course overview and four course modules, shows the page title and favicon in the browser tab, and has working navigation links.
+
+Conclusion:
+The practical helped in understanding the importance of meta tags, page titles, favicons, semantic elements and headings for making a webpage search engine friendly.
